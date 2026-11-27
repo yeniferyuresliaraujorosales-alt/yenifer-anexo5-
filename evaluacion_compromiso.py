@@ -1,10 +1,3 @@
-"""
-Fase 5 - Evaluación Final POA
-Curso: Fundamentos de Programación (213022) - UNAD
-Estudiante: Yenifer Yuresly Araujo Rosales
-Solución Problema 1: Evaluación del nivel de compromiso de sesiones en plataforma digital.
-"""
-
 
 def clasificar_sesion(duracion_seg: int | float, clics: int) -> str:
     """
